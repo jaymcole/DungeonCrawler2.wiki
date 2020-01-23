@@ -1,3 +1,3 @@
-Items
-Enemies
-Spells
+* Items
+* Enemies
+* Spells
